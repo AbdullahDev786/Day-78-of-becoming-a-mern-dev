@@ -1,0 +1,170 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>async and await exercise</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .container {
+    background: #0b3d0b;
+    color: #00ff41;
+    font-family: "Courier New", monospace;
+    padding: 15px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.text {
+    margin: 6px 0;
+    text-shadow: 0 0 5px #00ff41;
+}
+       
+        h1 {
+            margin: 20px 0px;
+        }
+
+        .text::before {
+    content: "> ";
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- create a hacking simulator whcih has green background and it shows these messages with random delays of 1 to 7 seconds
+    
+    
+    Initializing Hacking....
+    Reading your Files.....
+    Password Files Detected....
+    Sending all passwords and personal files to server....
+    cleaning up.....
+
+    the three dots must blink so that it looks like a real terminal
+
+    -->
+<!-- 
+    <h1>Hacking Simulator</h1>
+    <div class="container"></div>
+
+    <script src="script.js"></script>
+</body> -->
+<!-- </html> --> -->
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #050505;
+    font-family: "Courier New", monospace;
+    padding: 20px;
+}
+
+.title {
+    color: #00ff41;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #00ff41;
+}
+
+/* Terminal shell */
+.terminal {
+    width: 100%;
+    max-width: 420px;
+    background: #0b1f0b;
+    border-radius: 8px;
+    box-shadow: 0 0 25px rgba(0, 255, 65, 0.25);
+    overflow: hidden;
+}
+
+/* Header bar */
+.terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px;
+    background: #0f2a0f;
+    border-bottom: 1px solid #003b10;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.terminal-title {
+    margin-left: auto;
+    font-size: 12px;
+    color: #8aff9c;
+}
+
+/* Terminal body */
+.container {
+    height: 320px;
+    padding: 12px;
+    overflow-y: auto;
+    color: #00ff41;
+}
+
+/* Text lines */
+.text {
+    margin: 6px 0;
+    font-size: 14px;
+    line-height: 1.4;
+    text-shadow: 0 0 6px rgba(0, 255, 65, 0.6);
+}
+
+/* Prompt symbol */
+.text::before {
+    content: "> ";
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+    .container {
+        height: 260px;
+        font-size: 13px;
+    }
+}
+
+</style>
+
+<h1 class="title">Hacking Simulator</h1>
+
+<div class="terminal">
+    <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="terminal-title">secure-shell</span>
+    </div>
+
+    <div class="container"></div>
+</div>
+<script src="script.js"></script>
